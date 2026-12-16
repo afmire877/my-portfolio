@@ -74,7 +74,7 @@
     "babel-preset-gatsby": "^0.2.36",
     "gh-pages": "^2.2.0",
     "identity-obj-proxy": "^3.0.0",
-    "jest": "^25.5.4",
+    "jest": "^30.5.2",
     "react-test-renderer": "^16.14.0"
   },
   "quokka": {
